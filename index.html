@@ -82,6 +82,16 @@
     text-indent:.55em;
     color:rgba(246,239,224,.45);
   }
+  .sub{
+    margin-top:.5em;
+    font-family:"Noto Serif SC","Songti SC",serif;
+    font-size:clamp(13px,1.7vw,19px);
+    font-weight:400;
+    letter-spacing:.52em;
+    text-indent:.52em;
+    color:rgba(246,239,224,.7);
+    text-shadow:0 2px 18px rgba(232,200,135,.22);
+  }
 
   .bottom{
     position:fixed;
@@ -160,12 +170,12 @@
 <header class="top">
   <p class="eyebrow">A little light for the longest nights</p>
   <h1>Merry Christmas</h1>
-  <p class="year">2026</p>
+  <p class="sub">圣诞快乐</p>
 </header>
 
 <footer class="bottom">
   <span class="hint">拖动旋转圣诞树 · 点击放一朵烟花</span>
-  <span class="badge">christmas-tree v17.6</span>
+  <span class="badge">Christmas-tree v17.6 · 2026</span>
 </footer>
 
 <button id="music" class="music" aria-pressed="false" title="播放/暂停圣诞旋律">
@@ -367,8 +377,8 @@
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
 
     cx = W / 2;
-    cy = H * 0.58;
-    treeH = Math.min(H * 0.54, W * 0.82);
+    cy = H * 0.60;
+    treeH = Math.min(H * 0.52, W * 0.8);
     baseR = treeH * 0.335;
 
     buildTree();
